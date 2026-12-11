@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "tests/test_fieldpair.py"],
+  "demo": ["python3", "-m", "fieldpair_demo"]
+}
